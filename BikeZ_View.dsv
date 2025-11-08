@@ -1,0 +1,445 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="f51f43b6-e136-45f0-9a11-b60d75462cc6" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>BikeZ_View</ID>
+  <Name>BikeZ_View</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>BikeZ_DS</DataSourceID>
+  <Schema>
+    <xs:schema id="BikeZ_View" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="BikeZ_View" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="8eb96b68-4b8c-4050-a3da-643cd351d210">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_DT_Almacen" msprop:design-time-name="ca2e1e9a-669a-409a-991a-ba12651e17bf" msprop:DbTableName="DT_Almacen" msprop:FriendlyName="DT_Almacen" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="AlmacenID" msprop:design-time-name="2e800411-8259-456f-8c88-c67c65aeb242" msprop:DbColumnName="AlmacenID" msprop:FriendlyName="AlmacenID" type="xs:int" />
+                  <xs:element name="Almacen" msprop:design-time-name="012575c3-4ad6-4a65-b8e0-fad17744e451" msprop:DbColumnName="Almacen" msprop:FriendlyName="Almacen">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="TerritorioID" msprop:design-time-name="fbfe985d-29e2-4341-b53f-bd33c1fbb66e" msprop:DbColumnName="TerritorioID" msprop:FriendlyName="TerritorioID" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DT_Categoria_Producto" msprop:design-time-name="d84489c6-ee04-40d3-a213-4379a5fc20e0" msprop:DbTableName="DT_Categoria_Producto" msprop:FriendlyName="DT_Categoria_Producto" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="CategoriaID" msprop:design-time-name="0018d1ad-5a27-4f7f-80f6-bd4a4970ce0c" msprop:DbColumnName="CategoriaID" msprop:FriendlyName="CategoriaID" type="xs:int" />
+                  <xs:element name="Categoria" msprop:design-time-name="8ec7787b-ed61-418f-8389-ee650fb470a4" msprop:DbColumnName="Categoria" msprop:FriendlyName="Categoria">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DT_Cliente" msprop:design-time-name="fab52c5b-e31b-4180-a4cb-2d2c7d12f62f" msprop:DbTableName="DT_Cliente" msprop:FriendlyName="DT_Cliente" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ClienteID" msprop:design-time-name="4fff19ae-7010-40ea-b18c-ffc9e3e95ad4" msprop:DbColumnName="ClienteID" msprop:FriendlyName="ClienteID" type="xs:int" />
+                  <xs:element name="Nom_Cliente" msprop:design-time-name="e5edadb0-9624-45ed-92a7-342113d6aca1" msprop:DbColumnName="Nom_Cliente" msprop:FriendlyName="Nom_Cliente">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DT_Empleado" msprop:design-time-name="fa850b35-a82c-4681-adbf-681eec9ccfc5" msprop:DbTableName="DT_Empleado" msprop:FriendlyName="DT_Empleado" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="EmpleadoID" msprop:design-time-name="8bd4651a-1863-4403-900e-7598010452d1" msprop:DbColumnName="EmpleadoID" msprop:FriendlyName="EmpleadoID" type="xs:int" />
+                  <xs:element name="Cargo" msprop:design-time-name="7510f5c4-a1bc-40e3-8f20-4b17d634ea56" msprop:DbColumnName="Cargo" msprop:FriendlyName="Cargo">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FechaNacimiento" msprop:design-time-name="1b734203-7ae5-4767-b5e4-1cac60f5e98f" msprop:DbColumnName="FechaNacimiento" msprop:FriendlyName="FechaNacimiento" type="xs:dateTime" />
+                  <xs:element name="EstadoCivil" msprop:design-time-name="168228d0-a4dd-4412-9356-a7d0bf40d889" msprop:DbColumnName="EstadoCivil" msprop:FriendlyName="EstadoCivil">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="1" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Genero" msprop:design-time-name="0a40b278-b235-4de3-ab6c-245eba4d20d0" msprop:DbColumnName="Genero" msprop:FriendlyName="Genero">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="1" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="FechaContratacion" msprop:design-time-name="ee14654f-a9f3-469a-a735-c1add83bf416" msprop:DbColumnName="FechaContratacion" msprop:FriendlyName="FechaContratacion" type="xs:dateTime" />
+                  <xs:element name="HorasVacaciones" msprop:design-time-name="dd3514ae-64ea-4520-95bb-2c66e7152770" msprop:DbColumnName="HorasVacaciones" msprop:FriendlyName="HorasVacaciones" type="xs:short" />
+                  <xs:element name="TerritorioID" msprop:design-time-name="bd5f6cd0-c5d9-4d83-940c-8ae9d1ee01c1" msprop:DbColumnName="TerritorioID" msprop:FriendlyName="TerritorioID" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DT_FechaCom" msprop:design-time-name="86ce1394-5803-4beb-86c5-cb3551a12c85" msprop:DbTableName="DT_FechaCom" msprop:FriendlyName="DT_FechaCom" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FechaComID" msprop:design-time-name="204c4967-a87c-4c68-9519-e92fe90cd378" msprop:DbColumnName="FechaComID" msprop:FriendlyName="FechaComID" type="xs:int" />
+                  <xs:element name="dia" msprop:design-time-name="f00a18d2-6da0-4c3c-9b21-f5e81d0d2534" msprop:DbColumnName="dia" msprop:FriendlyName="dia" type="xs:int" />
+                  <xs:element name="semana" msprop:design-time-name="f2ba5e6a-cb33-420b-bbe0-bb1101610fa1" msprop:DbColumnName="semana" msprop:FriendlyName="semana" type="xs:int" />
+                  <xs:element name="mes" msprop:design-time-name="1c71b67d-9d94-4663-845b-6b763c50525f" msprop:DbColumnName="mes" msprop:FriendlyName="mes" type="xs:int" />
+                  <xs:element name="semestre" msprop:design-time-name="845b66ab-4e3a-4fcd-8302-11d63c9f0e40" msprop:DbColumnName="semestre" msprop:FriendlyName="semestre" type="xs:int" />
+                  <xs:element name="annio" msprop:design-time-name="d761dbc7-b3ac-4f34-a3df-c1ab116e7a22" msprop:DbColumnName="annio" msprop:FriendlyName="annio" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DT_FechaEnv" msprop:design-time-name="9fe72d24-7a2e-4d15-8204-55af57939b26" msprop:DbTableName="DT_FechaEnv" msprop:FriendlyName="DT_FechaEnv" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="FechaEnvID" msprop:design-time-name="86fe982c-9838-4187-b999-0b3ba5176e3a" msprop:DbColumnName="FechaEnvID" msprop:FriendlyName="FechaEnvID" type="xs:int" />
+                  <xs:element name="dia" msprop:design-time-name="352a7309-d965-434f-bf8a-89eea2351635" msprop:DbColumnName="dia" msprop:FriendlyName="dia" type="xs:int" />
+                  <xs:element name="semana" msprop:design-time-name="426741d9-d8c0-4c0f-8ea1-7c5719a6d015" msprop:DbColumnName="semana" msprop:FriendlyName="semana" type="xs:int" />
+                  <xs:element name="mes" msprop:design-time-name="c51db536-9ef7-4c67-86ed-1fcc381b428f" msprop:DbColumnName="mes" msprop:FriendlyName="mes" type="xs:int" />
+                  <xs:element name="semestre" msprop:design-time-name="0d29a84e-2795-4602-b1c5-aac9982ecdad" msprop:DbColumnName="semestre" msprop:FriendlyName="semestre" type="xs:int" />
+                  <xs:element name="annio" msprop:design-time-name="8333b4f0-d5d1-4a5a-ba51-6af6e42dd3de" msprop:DbColumnName="annio" msprop:FriendlyName="annio" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DT_Pais_Almacen" msprop:design-time-name="faafb98e-1635-46fe-a1f5-116b028e32c9" msprop:DbTableName="DT_Pais_Almacen" msprop:FriendlyName="DT_Pais_Almacen" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PaisID" msprop:design-time-name="bbc9d57d-d41b-4048-8fae-44b6ea475bc0" msprop:DbColumnName="PaisID" msprop:FriendlyName="PaisID">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="3" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Pais" msprop:design-time-name="1356e4a7-5dcb-4090-ae2c-94e1e96714cd" msprop:DbColumnName="Pais" msprop:FriendlyName="Pais">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DT_Pais_Empleado" msprop:design-time-name="d8727d7b-acce-4422-9070-a35d11a6f0bd" msprop:DbTableName="DT_Pais_Empleado" msprop:FriendlyName="DT_Pais_Empleado" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PaisID" msprop:design-time-name="c8154f67-b0cd-45d7-921c-2474ef4bb98c" msprop:DbColumnName="PaisID" msprop:FriendlyName="PaisID">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="3" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Pais" msprop:design-time-name="12b50752-e3b7-4ef3-8291-7343e62423e1" msprop:DbColumnName="Pais" msprop:FriendlyName="Pais">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DT_Pais_Venta" msprop:design-time-name="3349eeee-dbf4-4ebc-8610-07f525a607aa" msprop:DbTableName="DT_Pais_Venta" msprop:FriendlyName="DT_Pais_Venta" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="PaisID" msprop:design-time-name="23a81260-6ff8-4e7f-96a2-1611aca79895" msprop:DbColumnName="PaisID" msprop:FriendlyName="PaisID">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="3" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Pais" msprop:design-time-name="fb0d2e7f-ffcc-4920-b391-0328c6ad4e3f" msprop:DbColumnName="Pais" msprop:FriendlyName="Pais" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DT_Producto" msprop:design-time-name="96fbde08-5daa-466e-9746-b0b628db2e26" msprop:DbTableName="DT_Producto" msprop:FriendlyName="DT_Producto" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ProductoID" msprop:design-time-name="482c7904-7ae9-458a-870c-8639c29564d0" msprop:DbColumnName="ProductoID" msprop:FriendlyName="ProductoID" type="xs:int" />
+                  <xs:element name="NomProducto" msprop:design-time-name="9ae0007b-a780-478a-860e-cc920245c160" msprop:DbColumnName="NomProducto" msprop:FriendlyName="NomProducto" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Color" msprop:design-time-name="172bdebe-5e7b-49b4-8075-849325cf1cfb" msprop:DbColumnName="Color" msprop:FriendlyName="Color" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="15" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="CategoriaID" msprop:design-time-name="35bf8cbf-c701-4af2-af02-28eaf5ea3461" msprop:DbColumnName="CategoriaID" msprop:FriendlyName="CategoriaID" type="xs:int" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DT_Territorio_Almacen" msprop:design-time-name="f2a93e5b-55e5-4b80-8c07-3afd640fcb44" msprop:DbTableName="DT_Territorio_Almacen" msprop:FriendlyName="DT_Territorio_Almacen" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TerritorioID" msprop:design-time-name="7836163e-572d-42e0-867b-bdd590080735" msprop:DbColumnName="TerritorioID" msprop:FriendlyName="TerritorioID" type="xs:int" />
+                  <xs:element name="Territorio" msprop:design-time-name="026d427e-f6fb-48fd-9eab-9cb95144e205" msprop:DbColumnName="Territorio" msprop:FriendlyName="Territorio">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Grupo" msprop:design-time-name="e40e01ce-839e-4bfe-ac95-285b02a68ca5" msprop:DbColumnName="Grupo" msprop:FriendlyName="Grupo">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PaisID" msprop:design-time-name="825eddb9-d483-4874-a5c9-be9f5b92c38f" msprop:DbColumnName="PaisID" msprop:FriendlyName="PaisID">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="3" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DT_Territorio_Empleado" msprop:design-time-name="0633d7c6-c085-4c5f-91ff-f6a9dba7896d" msprop:DbTableName="DT_Territorio_Empleado" msprop:FriendlyName="DT_Territorio_Empleado" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TerritorioID" msprop:design-time-name="aabfa9ed-6226-4d26-9695-c40c00c03b8a" msprop:DbColumnName="TerritorioID" msprop:FriendlyName="TerritorioID" type="xs:int" />
+                  <xs:element name="Territorio" msprop:design-time-name="c74a59cb-7255-4eb6-8738-cea4be7b84ae" msprop:DbColumnName="Territorio" msprop:FriendlyName="Territorio">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Grupo" msprop:design-time-name="5fd53eec-9263-4ac8-bc88-38747cc2560c" msprop:DbColumnName="Grupo" msprop:FriendlyName="Grupo">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PaisID" msprop:design-time-name="377e25ac-29fc-430e-a59d-8731e53b4fb6" msprop:DbColumnName="PaisID" msprop:FriendlyName="PaisID">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="3" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DT_Territorio_Venta" msprop:design-time-name="28c1b3cf-6503-4185-905c-c44735d31659" msprop:DbTableName="DT_Territorio_Venta" msprop:FriendlyName="DT_Territorio_Venta" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="TerritorioID" msprop:design-time-name="1ededdee-0bf1-430b-98cf-dc583c194683" msprop:DbColumnName="TerritorioID" msprop:FriendlyName="TerritorioID" type="xs:int" />
+                  <xs:element name="Territorio" msprop:design-time-name="b6709b67-203f-45f3-830c-63e06f1130f4" msprop:DbColumnName="Territorio" msprop:FriendlyName="Territorio">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="Grupos" msprop:design-time-name="9b337a1c-31f7-4317-a80a-fdcecfe9ea1c" msprop:DbColumnName="Grupos" msprop:FriendlyName="Grupos">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="PaisID" msprop:design-time-name="f0dfc034-bf5c-4cb2-ac26-77988abd30db" msprop:DbColumnName="PaisID" msprop:FriendlyName="PaisID" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="3" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FT_VENTA" msprop:design-time-name="06618405-fc12-41c6-a08c-7979bda67b93" msprop:DbTableName="FT_VENTA" msprop:FriendlyName="FT_VENTA" msprop:DbSchemaName="dbo" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="VentaID" msprop:design-time-name="565e05bf-7c8b-477c-a50f-d4dc8d995caf" msprop:DbColumnName="VentaID" msprop:FriendlyName="VentaID" type="xs:int" />
+                  <xs:element name="ProductoID" msprop:design-time-name="9ac7b2b0-a118-40db-a2fb-b16461e46e92" msprop:DbColumnName="ProductoID" msprop:FriendlyName="ProductoID" type="xs:int" />
+                  <xs:element name="EmpleadoID" msprop:design-time-name="f4f89a13-6139-4163-8c67-a529a6cbab4a" msprop:DbColumnName="EmpleadoID" msprop:FriendlyName="EmpleadoID" type="xs:int" />
+                  <xs:element name="ClienteID" msprop:design-time-name="973d1daf-2aee-43af-a6de-528034044332" msprop:DbColumnName="ClienteID" msprop:FriendlyName="ClienteID" type="xs:int" />
+                  <xs:element name="FechaComID" msprop:design-time-name="8b0ef4a8-3557-40e8-a914-8b1cebb55605" msprop:DbColumnName="FechaComID" msprop:FriendlyName="FechaComID" type="xs:int" />
+                  <xs:element name="FechaEnvID" msprop:design-time-name="79237d81-fb94-46b5-a2b6-1cb63b1ac7c7" msprop:DbColumnName="FechaEnvID" msprop:FriendlyName="FechaEnvID" type="xs:int" />
+                  <xs:element name="TerritorioVenID" msprop:design-time-name="6ca3a233-6c21-475d-9a33-6f830188d4c4" msprop:DbColumnName="TerritorioVenID" msprop:FriendlyName="TerritorioVenID" type="xs:int" />
+                  <xs:element name="Cantidad" msprop:design-time-name="08410d72-84f5-4b22-97aa-f62423dfd25c" msprop:DbColumnName="Cantidad" msprop:FriendlyName="Cantidad" type="xs:short" />
+                  <xs:element name="PrecioUnitario" msprop:design-time-name="659294da-8be4-4d69-82f7-83b644b65bb3" msprop:DbColumnName="PrecioUnitario" msprop:FriendlyName="PrecioUnitario" type="xs:decimal" />
+                  <xs:element name="Total_Venta" msprop:design-time-name="4de52f03-da69-473d-b14c-af5ced30ed37" msprop:DbColumnName="Total_Venta" msprop:FriendlyName="Total_Venta" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_Almacen" />
+          <xs:field xpath="AlmacenID" />
+        </xs:unique>
+        <xs:unique name="dbo_DT_Categoria_Producto_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_Categoria_Producto" />
+          <xs:field xpath="CategoriaID" />
+        </xs:unique>
+        <xs:unique name="dbo_DT_Cliente_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_Cliente" />
+          <xs:field xpath="ClienteID" />
+        </xs:unique>
+        <xs:unique name="dbo_DT_Empleado_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_Empleado" />
+          <xs:field xpath="EmpleadoID" />
+        </xs:unique>
+        <xs:unique name="dbo_DT_FechaCom_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_FechaCom" />
+          <xs:field xpath="FechaComID" />
+        </xs:unique>
+        <xs:unique name="dbo_DT_FechaEnv_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_FechaEnv" />
+          <xs:field xpath="FechaEnvID" />
+        </xs:unique>
+        <xs:unique name="dbo_DT_Pais_Almacen_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_Pais_Almacen" />
+          <xs:field xpath="PaisID" />
+        </xs:unique>
+        <xs:unique name="dbo_DT_Pais_Empleado_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_Pais_Empleado" />
+          <xs:field xpath="PaisID" />
+        </xs:unique>
+        <xs:unique name="dbo_DT_Pais_Venta_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_Pais_Venta" />
+          <xs:field xpath="PaisID" />
+        </xs:unique>
+        <xs:unique name="dbo_DT_Producto_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_Producto" />
+          <xs:field xpath="ProductoID" />
+        </xs:unique>
+        <xs:unique name="dbo_DT_Territorio_Almacen_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_Territorio_Almacen" />
+          <xs:field xpath="TerritorioID" />
+        </xs:unique>
+        <xs:unique name="dbo_DT_Territorio_Empleado_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_Territorio_Empleado" />
+          <xs:field xpath="TerritorioID" />
+        </xs:unique>
+        <xs:unique name="dbo_DT_Territorio_Venta_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DT_Territorio_Venta" />
+          <xs:field xpath="TerritorioID" />
+        </xs:unique>
+        <xs:unique name="dbo_FT_VENTA_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_FT_VENTA" />
+          <xs:field xpath="VentaID" />
+          <xs:field xpath="ProductoID" />
+          <xs:field xpath="EmpleadoID" />
+          <xs:field xpath="ClienteID" />
+          <xs:field xpath="FechaComID" />
+          <xs:field xpath="FechaEnvID" />
+          <xs:field xpath="TerritorioVenID" />
+        </xs:unique>
+        <xs:keyref name="FK_FT_VENTA_DT_Producto" refer="dbo_DT_Producto_Constraint1">
+          <xs:selector xpath=".//dbo_FT_VENTA" />
+          <xs:field xpath="ProductoID" />
+        </xs:keyref>
+        <xs:keyref name="FK_FT_VENTA_DT_Cliente" refer="dbo_DT_Cliente_Constraint1">
+          <xs:selector xpath=".//dbo_FT_VENTA" />
+          <xs:field xpath="ClienteID" />
+        </xs:keyref>
+        <xs:keyref name="FK_FT_VENTA_DT_Empleado" refer="dbo_DT_Empleado_Constraint1">
+          <xs:selector xpath=".//dbo_FT_VENTA" />
+          <xs:field xpath="EmpleadoID" />
+        </xs:keyref>
+        <xs:keyref name="FK_FT_VENTA_DT_FechaEnv" refer="dbo_DT_FechaEnv_Constraint1">
+          <xs:selector xpath=".//dbo_FT_VENTA" />
+          <xs:field xpath="FechaEnvID" />
+        </xs:keyref>
+        <xs:keyref name="FK_FT_VENTA_DT_FechaCom" refer="dbo_DT_FechaCom_Constraint1">
+          <xs:selector xpath=".//dbo_FT_VENTA" />
+          <xs:field xpath="FechaComID" />
+        </xs:keyref>
+        <xs:keyref name="FK_FT_VENTA_DT_Territorio_Venta" refer="dbo_DT_Territorio_Venta_Constraint1">
+          <xs:selector xpath=".//dbo_FT_VENTA" />
+          <xs:field xpath="TerritorioVenID" />
+        </xs:keyref>
+        <xs:keyref name="FK_DT_Territorio_Venta_DT_Pais_Venta" refer="dbo_DT_Pais_Venta_Constraint1">
+          <xs:selector xpath=".//dbo_DT_Territorio_Venta" />
+          <xs:field xpath="PaisID" />
+        </xs:keyref>
+        <xs:keyref name="FK_DT_Territorio_Empleado_DT_Pais_Empleado" refer="dbo_DT_Pais_Empleado_Constraint1">
+          <xs:selector xpath=".//dbo_DT_Territorio_Empleado" />
+          <xs:field xpath="PaisID" />
+        </xs:keyref>
+        <xs:keyref name="FK_DT_Territorio_Almacen_DT_Pais_Almacen" refer="dbo_DT_Pais_Almacen_Constraint1">
+          <xs:selector xpath=".//dbo_DT_Territorio_Almacen" />
+          <xs:field xpath="PaisID" />
+        </xs:keyref>
+        <xs:keyref name="FK_DT_Producto_DT_Categoria_Producto" refer="dbo_DT_Categoria_Producto_Constraint1">
+          <xs:selector xpath=".//dbo_DT_Producto" />
+          <xs:field xpath="CategoriaID" />
+        </xs:keyref>
+        <xs:keyref name="FK_DT_Empleado_DT_Territorio_Empleado" refer="dbo_DT_Territorio_Empleado_Constraint1">
+          <xs:selector xpath=".//dbo_DT_Empleado" />
+          <xs:field xpath="TerritorioID" />
+        </xs:keyref>
+        <xs:keyref name="FK_DT_Almacen_DT_Territorio_Almacen" refer="dbo_DT_Territorio_Almacen_Constraint1">
+          <xs:selector xpath=".//dbo_DT_Almacen" />
+          <xs:field xpath="TerritorioID" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <BikeZ_View xmlns="" />
+  </Schema>
+</DataSourceView>
